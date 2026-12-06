@@ -1,0 +1,66 @@
+{
+ "drawing": "Consoles/1970-1979/73050 - T1202/1973 - 73050 - 12 Channel Audio Mixing Console.pdf",
+ "page": 9,
+ "version": 1,
+ "trace": "_traces/b81d9b27fff3acea-p9.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1547, 2000],
+  "mm": [334.0, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "9", "pages": "25"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [3.2, -0.2, 334.0, 431.8],
+ "outlines": {
+  "line": {"rings": 1206, "straight": {"n": 20767, "mm": 30764.0}, "curved": {"n": 2915, "mm": 4253.7}},
+  "text": {"rings": 377, "straight": {"n": 2440, "mm": 2614.8}, "curved": {"n": 647, "mm": 915.1}}
+ },
+ "circles": [],
+ "boxes": [
+  {"mm": [164.5, 274.6, 180.7, 284.6], "w": 16.1, "h": 9.9, "from": "ring"},
+  {"mm": [164.7, 264.0, 180.9, 274.4], "w": 16.2, "h": 10.4, "from": "ring"},
+  {"mm": [164.9, 243.8, 181.0, 253.7], "w": 16.0, "h": 9.9, "from": "ring"}
+ ],
+ "text": {
+  "words": 27,
+  "lines": [
+   {"mm": [47.5, 422.3, 123.3, 431.8], "text": "ILo HEFOn |"},
+   {"mm": [45.8, 412.4, 178.5, 424.0], "text": "TZSTED 3Y MA_WEITZMANN"},
+   {"mm": [265.6, 411.3, 299.9, 421.6], "text": "72252"},
+   {"mm": [48.4, 403.9, 73.2, 413.8], "text": "DATE"},
+   {"mm": [86.1, 403.3, 101.5, 413.9], "text": "21"},
+   {"mm": [31.5, 388.4, 142.7, 399.9], "text": "XEASURED SIGNA ["},
+   {"mm": [178.3, 387.3, 239.2, 397.6], "text": "FREQUENCY"},
+   {"mm": [306.8, 386.2, 332.1, 396.6], "text": "CROS"},
+   {"mm": [45.6, 378.7, 73.0, 389.0], "text": "Path"},
+   {"mm": [107.7, 378.0, 133.6, 387.6], "text": "PATX"},
+   {"mm": [270.3, 375.2, 292.3, 388.7], "text": "s/N"},
+   {"mm": [104.1, 370.9, 144.4, 379.6], "text": "+13 dBm"},
+   {"mm": [163.7, 369.4, 192.8, 379.2], "text": "30 J5O"},
+   {"mm": [212.9, 369.4, 260.8, 379.2], "text": "Ioxjisklcx"},
+   {"mm": [63.7, 358.4, 77.1, 366.1], "text": "M 1"},
+   {"mm": [98.0, 356.9, 145.3, 365.8], "text": "C43=M2"},
+   {"mm": [270.1, 356.0, 291.7, 365.6], "text": "33,5"},
+   {"mm": [30.0, 296.9, 74.3, 305.0], "text": "CHA M2"},
+   {"mm": [100.4, 296.0, 143.6, 304.6], "text": "Ch?_Mi"},
+   {"mm": [272.5, 295.8, 296.2, 303.5], "text": "83,0"},
+   {"mm": [99.7, 233.0, 151.8, 242.8], "text": "CHe-ks 2"},
+   {"mm": [272.2, 231.4, 295.8, 241.8], "text": "79.5"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1547 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 3–334 mm across, 0–432 mm up",
+  "- **Outlines:** line 1,206 rings, 20,767 straight (30,764 mm) / 2,915 curved (4,254 mm); text 377 rings, 2,440 straight (2,615 mm) / 647 curved (915 mm)",
+  "- **Closed boxes:** 3",
+  "- **Words (OCR):** 27 in 22 lines: ILo HEFOn | · TZSTED 3Y MA_WEITZMANN · 72252 · DATE · 21 · XEASURED SIGNA [ · FREQUENCY · CROS · Path · PATX · s/N · +13 dBm"
+ ]
+}

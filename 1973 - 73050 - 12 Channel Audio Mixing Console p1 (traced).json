@@ -1,0 +1,56 @@
+{
+ "drawing": "Consoles/1970-1979/73050 - T1202/1973 - 73050 - 12 Channel Audio Mixing Console.pdf",
+ "page": 1,
+ "version": 1,
+ "trace": "_traces/b81d9b27fff3acea-p1.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1547, 2000],
+  "mm": [334.0, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "1", "pages": "25"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [1.7, 40.8, 334.0, 431.8],
+ "outlines": {
+  "line": {"rings": 10, "straight": {"n": 73, "mm": 94.2}, "curved": {"n": 18, "mm": 21.9}},
+  "text": {"rings": 204, "straight": {"n": 1974, "mm": 2205.9}, "curved": {"n": 642, "mm": 966.9}},
+  "tb": {"rings": 1, "straight": {"n": 3, "mm": 3.0}, "curved": {"n": 1, "mm": 2.3}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 23,
+  "lines": [
+   {"mm": [139.3, 307.7, 203.4, 314.6], "text": "12 CHANNEL AUDIO"},
+   {"mm": [142.3, 300.5, 199.7, 308.2], "text": "MIXING CONSOLE"},
+   {"mm": [146.8, 287.6, 199.5, 294.1], "text": "PROJECT 73050"},
+   {"mm": [139.0, 137.1, 240.5, 144.3], "text": "DESIGNED AND MANURHCTURED"},
+   {"mm": [140.1, 131.5, 148.8, 136.8], "text": "TsY"},
+   {"mm": [151.1, 130.0, 237.5, 137.1], "text": "WARD-BECK SYSTEMS LID"},
+   {"mm": [139.7, 123.5, 216.8, 130.6], "text": "841 PROGRESS AVENCE"},
+   {"mm": [139.7, 116.6, 221.7, 124.3], "text": "SCARBOROUGH , ONTARIO _"},
+   {"mm": [140.3, 103.6, 195.8, 110.6], "text": "(416) 238-6550"},
+   {"mm": [139.3, 96.7, 196.5, 103.7], "text": "Telex 06-23469"}
+  ]
+ },
+ "title_block": {
+  "mm": [144.4, 121.4, 226.8, 145.7],
+  "from": "title-block words (training set)",
+  "text": ["DESIGNED AND MANURHCTURED", "TsY", "WARD-BECK SYSTEMS LID", "841 PROGRESS AVENCE"]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1547 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 2–334 mm across, 41–432 mm up",
+  "- **Outlines:** line 10 rings, 73 straight (94.2 mm) / 18 curved (21.9 mm); text 204 rings, 1,974 straight (2,206 mm) / 642 curved (967 mm); tb 1 rings, 3 straight (3.0 mm) / 1 curved (2.3 mm)",
+  "- **Words (OCR):** 23 in 10 lines: 12 CHANNEL AUDIO · MIXING CONSOLE · PROJECT 73050 · DESIGNED AND MANURHCTURED · TsY · WARD-BECK SYSTEMS LID · 841 PROGRESS AVENCE · SCARBOROUGH , ONTARIO _ · (416) 238-6550 · Telex 06-23469",
+  "- **Title block:** (144, 121)–(227, 146) mm: DESIGNED AND MANURHCTURED · TsY · WARD-BECK SYSTEMS LID · 841 PROGRESS AVENCE"
+ ]
+}

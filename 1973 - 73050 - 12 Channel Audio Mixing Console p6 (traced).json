@@ -1,0 +1,61 @@
+{
+ "drawing": "Consoles/1970-1979/73050 - T1202/1973 - 73050 - 12 Channel Audio Mixing Console.pdf",
+ "page": 6,
+ "version": 1,
+ "trace": "_traces/b81d9b27fff3acea-p6.svg",
+ "sheet": {
+  "number": "",
+  "title": "",
+  "dtype": "",
+  "type": "",
+  "size": "B",
+  "size_assumed": true,
+  "rotate": 0,
+  "px": [1547, 2000],
+  "mm": [334.0, 431.8],
+  "mm_per_px": 0.2159,
+  "facts": {"page": "6", "pages": "25"}
+ },
+ "units": "mm; x right, y up from the sheet's lower-left corner (as in the (traced).dxf)",
+ "bbox": [0.0, 42.3, 321.9, 431.8],
+ "outlines": {
+  "line": {"rings": 16, "straight": {"n": 297, "mm": 789.4}, "curved": {"n": 53, "mm": 64.7}},
+  "text": {"rings": 252, "straight": {"n": 2122, "mm": 2354.2}, "curved": {"n": 745, "mm": 1120.4}}
+ },
+ "circles": [],
+ "boxes": [],
+ "text": {
+  "words": 30,
+  "lines": [
+   {"mm": [130.0, 395.5, 199.5, 403.3], "text": "REPLACEABI PARTS"},
+   {"mm": [42.3, 343.1, 55.7, 348.3], "text": "301"},
+   {"mm": [105.8, 342.8, 151.8, 349.8], "text": "DESCRIPTION"},
+   {"mm": [202.3, 342.8, 215.3, 349.3], "text": "MFG"},
+   {"mm": [254.3, 343.1, 298.6, 348.3], "text": "PART NUMPER"},
+   {"mm": [30.7, 316.3, 52.2, 322.8], "text": "Knobs"},
+   {"mm": [106.2, 316.3, 183.3, 322.8], "text": "Level Control Knobs"},
+   {"mm": [201.2, 315.2, 223.2, 322.9], "text": "Rogan"},
+   {"mm": [253.7, 315.6, 294.7, 322.1], "text": "RP67-1-SK7"},
+   {"mm": [106.2, 309.2, 163.4, 316.1], "text": "Selector Knobs"},
+   {"mm": [200.8, 307.7, 223.0, 316.5], "text": "Rog an"},
+   {"mm": [253.7, 308.7, 295.8, 315.7], "text": "RB67-IB-SK"},
+   {"mm": [106.2, 288.2, 132.1, 295.9], "text": "System"},
+   {"mm": [134.3, 289.3, 147.7, 296.3], "text": "Pad"},
+   {"mm": [150.5, 288.4, 176.0, 296.4], "text": "Boards"},
+   {"mm": [201.9, 288.9, 215.3, 295.8], "text": "WBS"},
+   {"mm": [31.3, 289.3, 39.9, 295.8], "text": "PB"},
+   {"mm": [254.1, 288.9, 271.4, 295.4], "text": "M15O"},
+   {"mm": [30.7, 269.4, 59.8, 276.4], "text": "TBl-T32"},
+   {"mm": [106.2, 268.8, 187.2, 276.4], "text": "6x26 Terminal Blocks"},
+   {"mm": [202.3, 268.8, 215.3, 275.3], "text": "ADC"},
+   {"mm": [254.1, 268.8, 282.6, 275.8], "text": "PJ66O-6"}
+  ]
+ },
+ "dots": [],
+ "summary": [
+  "- **Sheet:** drawing, size B (assumed) 334 × 432 mm, 1547 × 2000 px traced (0.216 mm/px)",
+  "- **Ink extent:** 0–322 mm across, 42–432 mm up",
+  "- **Outlines:** line 16 rings, 297 straight (789 mm) / 53 curved (64.7 mm); text 252 rings, 2,122 straight (2,354 mm) / 745 curved (1,120 mm)",
+  "- **Words (OCR):** 30 in 22 lines: REPLACEABI PARTS · 301 · DESCRIPTION · MFG · PART NUMPER · Knobs · Level Control Knobs · Rogan · RP67-1-SK7 · Selector Knobs · Rog an · RB67-IB-SK"
+ ]
+}
